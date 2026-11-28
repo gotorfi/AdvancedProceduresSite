@@ -2,7 +2,7 @@
 
 
 const SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycbxszTZMEVmfvdOuurPG314z1hL916h5fv84waHbR0rxhJd173zlVWLZt1BeoBXQeNQNwQ/exec";
+    "https://script.google.com/macros/s/AKfycbzQxBHF6v13s_JUbF0pzlh52cVPKo_-unCqPT0Iu-BX1-X0vkE93RJT8Mk4ZiuJbjun1Q/exec";
 
 
 const category =

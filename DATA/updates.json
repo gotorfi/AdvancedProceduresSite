@@ -1,4 +1,138 @@
 [
+    {
+        "version": "1.5.0",
+        "title": "The Power Awakens",
+        "subtitle": "Boss themed update featuring advanced entity AI, laser effects, new procedure blocks, and bug fixes!",
+        "date": "2026-11-28",
+
+        "new_blocks": [
+            {
+                "category": "Entity",
+                "name": "Make [ entity ] flee from [ entity ] or block [ block ] mode [ mode ] distance [ x ] speed [ x ] active [ boolean ]",
+                "description": "Makes the selected entity flee from specified entities or a block."
+            },
+            {
+                "category": "Entity",
+                "name": "Make [ entity ] face [ HEAD FIRST / HEAD BACKWARD ] with body delay [ x ] ticks, power [ x ], active [ boolean ]",
+                "description": "Makes the selected entity turn its head in the specified direction."
+            },
+            {
+                "category": "Entity",
+                "name": "Can [ entity ] reach [ x ] [ y ] [ z ] with Vanilla Pathfinding",
+                "description": "Checks whether the selected entity can reach the specified position using vanilla pathfinding."
+            },
+            {
+                "category": "Player",
+                "name": "Flash from [ entity ] target [ SELF / ALL PLAYERS / RANDOM PLAYER / CLOSEST PLAYER ] fade in [ x ] strength [ x ] hold [ x ] fade out [ x ]",
+                "description": "Applies a screen flash to the selected player target(s)."
+            },
+            {
+                "category": "Block",
+                "name": "For blocks in radius [ x ] at [ x ] [ y ] [ z ] filter [ filter ] shape [ shape ] rotate x: [ x ] y: [ y ] z: [ z ] wall [ boolean ] scan [ mode ] vector [ iterator ] do",
+                "description": "Iterates through blocks within a specified radius and geometric shape."
+            },
+            {
+                "category": "Entity",
+                "name": "For [ entity type ] entities around [ x ] [ y ] [ z ] range [ x ] max [ x ] order [ order ] entity [ iterator ] vector [ iterator ] do",
+                "description": "Iterates through entities around a specified position."
+            },
+            {
+                "category": "Block",
+                "name": "Is corridor from [ x ] [ y ] [ z ] to [ x ] [ y ] [ z ] blocked by [ block type ] at width [ x ]",
+                "description": "Checks whether a corridor between two positions is blocked by the specified block type."
+            },
+            {
+                "category": "Event",
+                "name": "Start laser from [ x ] [ y ] [ z ] to [ x ] [ y ] [ z ] pattern [ pattern ] type rate [ x ] particle rate [ x ] spread [ x ] for [ x ] sec particle [ particle ]",
+                "description": "Creates a custom laser particle effect between two positions."
+            },
+            {
+                "category": "Entity",
+                "name": "Make [ entity ] follow [ entity ] distance [ x ] speed [ x ] max distance [ x ] until [ condition ] override AI [ boolean ] attack [ boolean ] manual stop [ boolean ]",
+                "description": "Makes an entity follow a target with configurable follow distance."
+            },
+            {
+                "category": "Entity",
+                "name": "Summon [ entity ] amount [ x ] at [ x ] [ y ] [ z ] entity [ iterator ] vector [ iterator ] do",
+                "description": "Summons a specified number of entities at a given position and executes the enclosed blocks for each summoned entity."
+            },
+            {
+                "category": "Advanced",
+                "name": "Cancel all plugin special blocks",
+                "description": "Cancels all active special blocks added by the Advanced Procedures plugin."
+            }
+        ],
+        
+
+        "new_variables": [
+            
+        ],
+
+        "new_triggers": [
+        ],
+
+        "new_versions": [
+        ],
+
+        "changes": [
+        ],
+
+        "fixes": [
+            "Mod Conflict: Blackhole and custom teleportation block did not work with more than 2 mods that used this Advanced Procedures Plugin.",
+            "Entity Override: Fixed small issues on override entity movement block such as entity trying to reach impossible destination and sometimes does not work.",
+            "Semi-Aquatic: Fixed issue where semi-aquatic entities would not swim properly in water e.g. tilting was choppy and some entities couldn't even swim."
+        ]
+    },
+    {
+        "date": "2024-06-01",
+        "title": "Advanced Procedures 2",
+        "subtitle": "Advanced Procedures 2 is going under development after 100 blocks has been added!",
+        "thumbnail": "advanced_procedures_2_thumbnail.png",
+        "sections": [
+            {
+                "title": "",
+                "content": [
+                    ""
+                ]
+            },
+            {
+                "title": "",
+                "content": [
+                    ""
+                ]
+            },
+            {
+                "title": "",
+                "content": [
+                    ""
+                ]
+            },
+            {
+                "title": "",
+                "content": [
+                    ""
+                ]
+            },
+            {
+                "title": "",
+                "content": [
+                    ""
+                ]
+            },
+            {
+                "title": "",
+                "content": [
+                    ""
+                ]
+            },
+            {
+                "title": "",
+                "content": [
+                    ""
+                ]
+            }
+        ]
+    },
     
     {
         "version": "1.4.0",
