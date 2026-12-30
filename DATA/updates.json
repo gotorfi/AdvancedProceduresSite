@@ -1,5 +1,37 @@
 [
     {
+        "version": "1.6.0",
+        "title": "Future Upgrade",
+        "subtitle": "Introducing 2026.3 support alongside various plugin bug fixes and improvements!",
+        "date": "2026-12-30",
+
+        "new_blocks": [
+
+            
+        ],
+
+        "new_variables": [
+
+        ],
+
+        "new_triggers": [
+
+        ],
+
+        "new_versions": [
+            "2026.3 [1.21.1 & 26.3]"
+        ],
+
+        "changes": [
+        ],
+
+        "fixes": [
+            "Custom elements: Fixed an issue where plugin procedures would not work correctly with custom elements from other mods.",
+            "Trigger: Fixed 'When explosion occurs' trigger typo that included extra '}'-symbol and broke the generated code structure.",
+            "Is Entity [Dropdown]: Fixed 'Is Entity [Dropdown]' block so that it now checks only chosen condition instead of checking all conditions at once."
+        ]
+    },
+    {
         "version": "1.5.0",
         "title": "The Power Awakens",
         "subtitle": "Boss themed update featuring advanced entity AI, laser effects, new procedure blocks, and bug fixes!",

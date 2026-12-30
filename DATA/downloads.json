@@ -6,18 +6,18 @@
         "supports": ["1.21.1", "1.21.4"]
     },
     {
-        "package": "DOWNLOADS/AdvancedProceduresPlugin_NeoForge_2025_3.zip",
-        "version": "2025.3",
-        "supports": ["1.21.1", "1.21.8"]
-    },
-    {
-        "package": "DOWNLOADS/AdvancedProceduresPlugin_NeoForge_2026_1.zip",
-        "version": "2026.1",
+        "package": "DOWNLOADS/AdvancedProceduresPlugin_NeoForge_2025_3_2026_1.zip",
+        "version": "2025.3-2026.1",
         "supports": ["1.21.1", "1.21.8"]
     },
     {
         "package": "DOWNLOADS/AdvancedProceduresPlugin_NeoForge_2026_2.zip",
         "version": "2026.2",
-        "supports": ["1.21.1", "1.21.11"]
+        "supports": ["1.21.1", "26.1.2"]
+    },
+    {
+        "package": "DOWNLOADS/AdvancedProceduresPlugin_NeoForge_2026_3.zip",
+        "version": "2026.3",
+        "supports": ["1.21.1", "26.3"]
     }
 ]
